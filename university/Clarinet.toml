@@ -1,0 +1,11 @@
+[project]
+name = "university"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.uni-courses]
+path = "contracts/uni-courses.clar"
+depends_on = []
